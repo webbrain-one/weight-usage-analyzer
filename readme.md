@@ -1,3 +1,5 @@
+
+
 # Weight Usage Analyzer
 Pruning and machine learning model compression techniques have been extensively studied. My goal was to investigate the importance of weights themselves, rather than just neurons or channels, to gain a finer understanding of model efficiency and complexity.
 
@@ -69,8 +71,8 @@ wua.show(model, X_np)
 Clone the repository and install locally:
 
 ```bash
-git clone https://github.com/AngelLagr/WeightUsageAnalyzer.git
-cd WeightUsageAnalyzer
+git clone https://github.com/AngelLagr/weight-usage-analyzer.git
+cd weight-usage-analyzer
 pip install -r requirements.txt
 ```
 
